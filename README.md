@@ -4,15 +4,34 @@
 
 A free interactive course on evaluating AI products, from [TiBen AI Academy](https://tibenai.in). It assumes no prior experience.
 
-**[Start the course](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/)**
+<p align="center"><a href="https://arulbenjaminchandru.github.io/ai-evals-learning-lab/"><img src="https://img.shields.io/badge/Start_the_course-free,_no_sign--up-20C3AF?style=for-the-badge&labelColor=0B1F3A" alt="Start the course: free, no sign-up"></a></p>
 
-![The course dashboard](docs/dashboard.png)
+[![The course dashboard](docs/dashboard.png)](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/)
+
+## For learners
+
+Open **https://arulbenjaminchandru.github.io/ai-evals-learning-lab/** in any modern browser, on a computer or phone. There is nothing to install.
+
+| Go to | What you do there |
+| --- | --- |
+| [Lessons](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/learn) | Work through 12 modules in order, about 5 hours in total |
+| [Playground](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/playground) | Try 15 hands-on experiments |
+| [Metrics lab](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/metrics) | Change the numbers and see precision, recall and other scores respond |
+| [Case studies](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/cases) | See how seven AI products were evaluated |
+| [Quizzes](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/quizzes) | Check what you remember |
+| [Final assessment](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/assessment) | Answer 30 questions; the default pass mark is 75% |
+| [Certificate](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/certificate) | Print it once you finish every lesson and pass the assessment |
+| [Glossary](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/#/glossary) | Look up a term |
+
+Your progress is saved only in the browser you use. Keep to the same browser and device, and don't clear its site data until you have your certificate.
 
 The syllabus is adapted from [AI Evals for Everyone](https://github.com/aishwaryanr/awesome-generative-ai-guide/tree/main/free_courses/ai_evals_for_everyone) by Aishwarya Naresh Reganti and Kiriti Badam, with added research. See [Credits](#credits).
 
 Everything runs in the browser. There is no backend, account or API key, and progress is saved in the browser's local storage.
 
-## Run it
+## Run it on your own computer
+
+This part is for developers. Learners can use the link above.
 
 You need [Node.js](https://nodejs.org) 20 or later.
 
