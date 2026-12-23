@@ -4,6 +4,8 @@
 
 A free interactive course on evaluating AI products, from [TiBen AI Academy](https://tibenai.in). It assumes no prior experience.
 
+**[Start the course](https://arulbenjaminchandru.github.io/ai-evals-learning-lab/)**
+
 ![The course dashboard](docs/dashboard.png)
 
 The syllabus is adapted from [AI Evals for Everyone](https://github.com/aishwaryanr/awesome-generative-ai-guide/tree/main/free_courses/ai_evals_for_everyone) by Aishwarya Naresh Reganti and Kiriti Badam, with added research. See [Credits](#credits).
@@ -30,7 +32,9 @@ Open the address it prints, normally http://localhost:5173.
 | `npm run build` | Checks types and writes the finished site to `dist/` |
 | `npm run preview` | Serves the finished site from `dist/` |
 
-To publish, upload the contents of `dist/` to any static host. Links use the `#` part of the address, so no server rules are needed and a subfolder works. Opening `dist/index.html` by double-clicking will not work, because browsers block module scripts on `file://` pages. Use `npm run preview`.
+Every push to `main` is tested, built and published to GitHub Pages by [deploy.yml](.github/workflows/deploy.yml).
+
+To publish somewhere else, upload the contents of `dist/` to any static host. Links use the `#` part of the address, so no server rules are needed and a subfolder works. Opening `dist/index.html` by double-clicking will not work, because browsers block module scripts on `file://` pages. Use `npm run preview`.
 
 ## What is inside
 

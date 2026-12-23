@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "A free interactive course on evaluating AI products, from TiBen AI Academy",
-  "homepage": "https://github.com/arulbenjaminchandru/ai-evals-learning-lab",
+  "homepage": "https://arulbenjaminchandru.github.io/ai-evals-learning-lab/",
   "engines": {
     "node": ">=20"
   },
